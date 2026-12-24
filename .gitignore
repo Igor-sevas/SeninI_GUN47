@@ -1,0 +1,90 @@
+# ============================================
+# Unity project .gitignore (with scripts/IDE config)
+# Place in project root (one level above Assets)
+# ============================================
+
+# ---------- Unity generated caches and temp directories ----------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+.utmp/
+
+# ---------- Memory/recording/crash related ----------
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+mono_crash.*.blob
+sysinfo.txt
+
+# ---------- IDE / editor caches (script development related) ----------
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# Gradle (Android builds)
+.gradle/
+
+# ---------- IDE auto-generated solution/project files ----------
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DotSettings.user
+.vsconfig
+
+# ---------- Unity generated meta files (for IDE-generated files) ----------
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ---------- Build artifacts ----------
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+
+# ---------- Addressables (if used) ----------
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+/[Aa]ssets/AddressableAssetsData/link.xml*
+/[Aa]ssets/Addressables_Temp/
+/[Aa]ssets/StreamingAssets/aa/
+/[Aa]ssets/StreamingAssets/aa.meta
+
+# ---------- Visual Scripting auto-generated ----------
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers/
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+
+# ---------- Test framework auto-generated ----------
+/[Aa]ssets/Resources/PerformanceTestRunInfo.json
+/[Aa]ssets/Resources/PerformanceTestRunSettings.json.meta
+/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# ---------- Other ----------
+crashlytics-build.properties
+*.blend1
+*.blend1.meta
+/[Aa]ssets/Plugins/Editor/JetBrains*
