@@ -1,9 +1,4 @@
-# ============================================
-# Unity project .gitignore (with scripts/IDE config)
-# Place in project root (one level above Assets)
-# ============================================
-
-# ---------- Unity generated caches and temp directories ----------
+# ============ Unity auto-generated directories ============
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
@@ -11,28 +6,11 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
-.utmp/
-
-# ---------- Memory/recording/crash related ----------
 /[Mm]emory[Cc]aptures/
 /[Rr]ecordings/
-mono_crash.*.blob
-sysinfo.txt
+.utmp/
 
-# ---------- IDE / editor caches (script development related) ----------
-# Visual Studio
-.vs/
-
-# VS Code
-.vscode/
-
-# JetBrains Rider
-.idea/
-
-# Gradle (Android builds)
-.gradle/
-
-# ---------- IDE auto-generated solution/project files ----------
+# ============ Unity generated solution and project files ============
 ExportedObj/
 .consulo/
 *.csproj
@@ -50,41 +28,76 @@ ExportedObj/
 *.mdb
 *.opendb
 *.VC.db
-*.DotSettings.user
 .vsconfig
 
-# ---------- Unity generated meta files (for IDE-generated files) ----------
+# ============ Unity generated meta files for ignored assets ============
 *.pidb.meta
 *.pdb.meta
 *.mdb.meta
 
-# ---------- Build artifacts ----------
+# ============ Unity crash reports and Mono auto-generated files ============
+sysinfo.txt
+mono_crash.*
+.dirstamp
+
+# ============ Build artifacts ============
 *.apk
 *.aab
+*.obb
 *.unitypackage
 *.unitypackage.meta
 *.app
+crashlytics-build.properties
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
 
-# ---------- Addressables (if used) ----------
-/[Aa]ssets/AddressableAssetsData/*/*.bin*
-/[Aa]ssets/AddressableAssetsData/link.xml*
+# ============ Addressables default ignores ============
+/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin
+/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin.meta
+/[Aa]ssets/AddressableAssetsData/link.xml
+/[Aa]ssets/AddressableAssetsData/link.xml.meta
 /[Aa]ssets/Addressables_Temp/
+/[Aa]ssets/Addressables_Temp.meta
 /[Aa]ssets/StreamingAssets/aa/
 /[Aa]ssets/StreamingAssets/aa.meta
 
-# ---------- Visual Scripting auto-generated ----------
+# ============ Visual Scripting auto-generated files ============
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers/
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
 
-# ---------- Test framework auto-generated ----------
-/[Aa]ssets/Resources/PerformanceTestRunInfo.json
-/[Aa]ssets/Resources/PerformanceTestRunSettings.json.meta
-/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+# ============ Test Framework auto-generated scenes ============
+/[Aa]ssets/InitTestScene*.unity
+/[Aa]ssets/InitTestScene*.unity.meta
 
-# ---------- Other ----------
-crashlytics-build.properties
-*.blend1
-*.blend1.meta
-/[Aa]ssets/Plugins/Editor/JetBrains*
+# ============ VS Code related ============
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+.history/
+
+# ============ Other IDE / editor caches ============
+.vs/
+.idea/
+.gradle/
+*.DotSettings.user
+
+# ============ OS generated files ============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ============ Logs and temp files ============
+*.log
+*.tmp
+*.bak

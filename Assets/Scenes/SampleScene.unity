@@ -447,7 +447,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _currentDelay: 0
-  _delay: 0.5
+  _delay: 1
   _duration: 5
 --- !u!114 &1693182631
 MonoBehaviour:

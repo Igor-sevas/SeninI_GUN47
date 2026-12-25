@@ -13,9 +13,9 @@ namespace DefaultNamespace
         //todo comment: Что произойдёт, если _delay > _duration?
         //Ответ: Если _delay больше _duration, то запись позиции объекта может не произойти ни разу,
         //так как время выполнения метода Update будет меньше времени задержки между записями.
-        [SerializeField, ReadOnly, Range(0.2f, 1.0f)]
+        [SerializeField, Range(0.2f, 1.0f)]
         private float _delay = 0.5f;
-        [SerializeField, ReadOnly, Min(0.2f)]
+        [SerializeField, Min(0.2f)]
         private float _duration = 5f;
 
         private void Start()
@@ -23,7 +23,8 @@ namespace DefaultNamespace
             //todo comment: Почему этот поиск производится здесь, а не в начале метода Update?
             //Ответ: Поиск компонента PositionSaver в методе Start выполняется один раз при инициализации, что повышает производительность,
             //в то время как поиск в методе Update выполнялся бы каждый кадр, что неэффективно.
-            if (_delay < _duration)
+          
+            if (_duration <= _delay)
 
             { 
             _duration = _delay * 5;
