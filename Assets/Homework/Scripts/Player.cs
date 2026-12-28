@@ -6,18 +6,17 @@ namespace Netologia.Homework
     public class Player : MonoBehaviour
     {
         private bool _ready;
-        private Rigidbody _ball;
+        private Ball _ball;
+
+        [SerializeField]
+        private Ball _ballPrefab;
 
         [SerializeField]
         private Transform _firePoint;
 
         [SerializeField]
-        private GameObject _ballPrefab;
-        [SerializeField]
         private float _startVelocity;
-        [SerializeField]
-        private float _lifetime;
-
+     
         [SerializeField]
         private float _respawnDelay;
 
@@ -27,10 +26,7 @@ namespace Netologia.Homework
             if (Input.GetKey(KeyCode.Space))
             {
                 StartCoroutine(Reloader());
-                _ball.isKinematic = false;
-                _ball.transform.parent = null;
-                _ball.velocity = transform.forward * _startVelocity;
-                Destroy(_ball.gameObject, _lifetime);
+                _ball.Launch(transform.forward * _startVelocity);
             }
         }
 
@@ -43,8 +39,7 @@ namespace Netologia.Homework
 
         private void Spawn()
         {
-            _ball = Instantiate(_ballPrefab, _firePoint.position, _firePoint.rotation).GetComponent<Rigidbody>();
-            _ball.isKinematic = true;
+            _ball = Instantiate(_ballPrefab, _firePoint.position, _firePoint.rotation);
             _ball.transform.SetParent(_firePoint);
             _ball.transform.localPosition = Vector3.zero;
             _ball.transform.localRotation = Quaternion.identity;

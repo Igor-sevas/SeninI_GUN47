@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 namespace Netologia.Homework
 {
+    [RequireComponent(typeof(Rigidbody))]
     public class Rotator : MonoBehaviour
     {
         [SerializeField]
@@ -18,8 +19,6 @@ namespace Netologia.Homework
                 yield return new WaitForFixedUpdate();
                 Quaternion delta = Quaternion.Euler(_rotate * Time.fixedDeltaTime);
                 _rb.MoveRotation(_rb.rotation * delta);
-
-                yield return null;
             }
         }
     }
